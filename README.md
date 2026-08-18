@@ -9,7 +9,8 @@ I ship AI agent tools, macOS apps, and side projects that scratch my own itches.
 ### Currently
 
 - Building [Bolo](https://github.com/a692570/bolo), voice dictation for macOS powered by Telnyx AI. Hold Right Option anywhere to dictate.
-- Working on AI agent skills, voice AI tooling, and content systems at Telnyx.
+- Exploring AI agent skills, voice AI tooling, and content systems on the side.
+- Curating [awesome-product-marketing](https://github.com/a692570/awesome-product-marketing), an opinionated resource list for PMMs at developer-first companies.
 - Writing about AI, voice, and developer tools on [LinkedIn](https://www.linkedin.com/in/absheksharma/) and [Substack](https://substack.com/@abhisheksharma).
 
 ---
