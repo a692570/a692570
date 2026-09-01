@@ -31,8 +31,6 @@ I ship AI agent tools, macOS apps, and side projects that scratch my own itches.
 
 <img src="https://ghchart.rshah.org/a692570" alt="Abhishek's GitHub Contributions" width="100%" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=a692570&theme=react-dark&hide_border=true&area=true" alt="Activity Graph" width="100%" />
-
 ---
 
 ### Featured Projects
