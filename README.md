@@ -37,6 +37,7 @@ I ship AI agent tools, macOS apps, and side projects that scratch my own itches.
 
 | Project | What it does |
 |---|---|
+| [Whodoku](https://github.com/a692570/whodoku) | 80 murder mystery logic puzzles. [Play it in your browser](https://abhisheksharma.si/whodoku/). |
 | [Bolo](https://github.com/a692570/bolo) | Voice dictation for macOS. Hold Right Option anywhere to dictate. Powered by Telnyx AI. |
 | [Podcast Transcriber](https://github.com/a692570/podcast-transcriber) | Transcribe any podcast episode. CLI + MCP server. Gemini, Whisper API, or local Whisper. |
 | [Hookscore](https://github.com/a692570/hookscore) | Score your hook. Predict if people will read your content using LLM surprise as a brain engagement proxy. |
