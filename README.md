@@ -48,7 +48,7 @@ The longer version is on [my site](https://abhisheksharma.si/#beliefs).
 | [Design Extractor](https://github.com/a692570/design-extractor) | Chrome extension that reverse-engineers any website's design system into a markdown file you can feed to an AI. |
 | [LLM Price Chart](https://github.com/a692570/llm-price-chart) | LLM Flagship API Pricing Tracker (Jan 2025 to present). |
 | [HourlyChime](https://github.com/a692570/HourlyChime) | Minimalist macOS menu bar app for hourly chimes and Pomodoro timer. |
-| [Triply](https://github.com/a692570/triply) | AI-powered travel brief. Flights, hotels, transport, itinerary in one command. |
+| [Triply](https://github.com/a692570/triply) | Trip planning skill for coding agents. Flights, hotels, weather, advisories and a day-by-day plan. |
 | [Nudge](https://github.com/a692570/nudge) | Installable dreamlining protocol for agentic coding assistants. Based on Tim Ferriss's 4HWW. |
 | [awesome-product-marketing](https://github.com/a692570/awesome-product-marketing) | Curated, opinionated resource list for PMMs at high-growth and developer-first companies. |
 
